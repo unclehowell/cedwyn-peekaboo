@@ -1,8 +1,8 @@
 name: sync-central
 # This webapp's own data store. data/peekaboo.json holds only what the Peekaboo page shows: the records tagged "peekaboo"
-# in the central catalogue (unclehowell/cedwyn data/core/records, main) or listed in tools/picks.json, with the fields the
+# in the central catalogue (unclehowell/bucklerfamily-estate data/core/records, main) or listed in tools/picks.json, with the fields the
 # cards use. tools/peekaboo_sync.py pulls it read-only and runs the word gate. While the branch core/peekaboo-records
-# exists (records not yet merged to main, unclehowell/cedwyn#141) it is read as an overlay on main, so no entry drops out.
+# exists (records not yet merged to main, successor overlay branch core/peekaboo-records) it is read as an overlay on main, so no entry drops out.
 # Derived: never edited by hand. Every 6 hours and on demand; commits only when the counts, entries or skipped list
 # changed (a new sync time alone is not a change); never force-pushes.
 # RENDER_HTML: while the page edit freeze is on, the server-rendered cards in index.html are left as they are and only the
@@ -30,7 +30,7 @@ jobs:
         run: |
           cp data/peekaboo.json /tmp/before.json
           REFS="--ref main"
-          if git ls-remote --exit-code --heads https://github.com/unclehowell/cedwyn.git "$OVERLAY" >/dev/null 2>&1; then REFS="$REFS --ref $OVERLAY"; fi
+          if git ls-remote --exit-code --heads https://github.com/unclehowell/bucklerfamily-estate.git "$OVERLAY" >/dev/null 2>&1; then REFS="$REFS --ref $OVERLAY"; fi
           echo "reading: $REFS"
           python3 tools/peekaboo_sync.py $REFS
       - name: Commit when something changed

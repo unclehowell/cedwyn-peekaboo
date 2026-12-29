@@ -1,22 +1,40 @@
 {
  "schema": "peekaboo/1",
- "synced_at": "2026-11-03T01:50:13Z",
+ "synced_at": "2026-12-29T02:41:49Z",
  "sources": [
   {
    "ref": "main",
    "files": [
+    "1877-prospects-2026-12-20.json",
+    "aitken-herald-and-today-audit-2026-12-26.json",
+    "barn-entities-2026-12-19.json",
+    "foi-chestnuts-additions.json",
     "foi-chestnuts.json",
     "foi-response-attachments.json",
+    "kissed-frogs-ll-probate-2026.json",
+    "leckwith-ingest-2026-12-21.json",
+    "negative-finds.json",
+    "newspaper-batch-2026-12-19.json",
+    "parcel-a-b-correction-2026-12-26.json",
+    "parcels.json",
     "places.json",
+    "preservation.json",
+    "rcahmw-nprn15342-2026-12-19.json",
     "recreation-scenes.json",
-    "screening.json"
+    "rhymney-iron-2026-12-26.json",
+    "screening.json",
+    "swp-clare-letters-2026-12-18.json",
+    "welsh-government-atisn-26-0425-2026-12-19.json",
+    "williams-standing-2026-12-21.json"
    ]
   },
   {
    "ref": "core/peekaboo-records",
    "files": [
+    "foi-chestnuts-additions.json",
     "foi-chestnuts.json",
     "foi-response-attachments.json",
+    "negative-finds.json",
     "peekaboo.json",
     "places.json",
     "recreation-scenes.json",
